@@ -1,0 +1,265 @@
+ body {
+           font-family: Rockwell, "Rockwell Nova", serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #0b5ed7;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0b5ed7;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+      .image-container img {
+    width: 15cm;
+    height: 15cm;
+    object-fit: contain;
+}
+
+     .image-contain {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+      .image-contain img {
+    width: 10cm;
+    height: 10cm;
+    object-fit: contain;
+}
+h3 {
+     font-family: "Times New Roman", Times, serif;
+    font-size: 28px;   /* puedes subir a 30–32px si quieres más impacto */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+        footer {
+            background-color: #0b5ed7;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+        /* CONTENEDOR EN UNA SOLA FILA */
+.bloque-funcion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* IMAGEN LADO IZQUIERDO */
+.imagen-funcion img {
+    width: 10cm;
+    height: 10cm;
+    object-fit: contain;
+}
+
+/* TEXTO LADO DERECHO */
+.texto-funcion {
+    flex: 1;
+}
+
+/* TÍTULO */
+.texto-funcion h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* PÁRRAFO */
+.texto-funcion p {
+    font-family: Rockwell, "Rockwell Nova", serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+/* CONTENEDOR DEL MAPA MENTAL */
+.mapa-mental {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+/* NODO CENTRAL */
+
+
+/* NODOS SECUNDARIOS */
+.nodo img {
+    width: 6cm;
+    height: 6cm;
+    object-fit: contain;
+}
+
+.nodo h4 {
+    font-family: Garamond, "EB Garamond", serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.nodo p {
+    font-family: Rockwell, "Rockwell Nova", serif;
+    font-size: 16px;
+}
+/* MAPA DE APLICACIÓN EN EL FÚTBOL */
+.mapa-futbol {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: center;
+    align-items: center;
+}
+
+
+/* NODOS SECUNDARIOS */
+.mapa-futbol .nodo img {
+    width: 6cm;
+    height: 6cm;
+    object-fit: contain;
+}
+
+.mapa-futbol .nodo h4 {
+    font-family: Garamond, "EB Garamond", serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.mapa-futbol .nodo p {
+    font-family: Rockwell, "Rockwell Nova", serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+/* CUADRO DE LLAVES */
+.cuadro-llaves {
+    margin-top: 20px;
+}
+
+.llave-principal {
+    display: flex;
+    align-items: flex-start;
+}
+
+.titulo-llave {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.llave-contenido {
+    border-left: 4px solid #0b5ed7;
+    padding-left: 20px;
+    font-family: Rockwell, "Rockwell Nova", serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.llave-contenido p {
+    margin-bottom: 15px;
+}
+
+
+.imagen-core img {
+   width: 10cm;
+    height: 10cm;
+    object-fit: contain;
+}
+.llave-principal {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+/* BLOQUE IZQUIERDO */
+.bloque-izquierdo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 260px;
+}
+
+/* TÍTULO */
+.titulo-llave {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN */
+.imagen-core img {
+    width: 8cm;
+    height: auto;
+    object-fit: contain;
+}
+.organos-flex {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* TEXTO */
+.organos-texto ul {
+    list-style: none;
+    padding: 0;
+}
+
+.organos-texto li {
+    margin-bottom: 18px;
+}
+
+.organo {
+    display: block;
+    font-family: "Rockwell", serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1f4fd8;
+    margin-bottom: 4px;
+}
+
+.organos-texto p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* IMAGEN */
+.organos-imagen img {
+    width: 8cm;
+    height: auto;
+    object-fit: contain;
+}
